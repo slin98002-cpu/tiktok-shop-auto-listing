@@ -1,0 +1,29 @@
+{
+  "key": "US-20260101-A100-01",
+  "categoryId": "000000",
+  "title": "Insulated Stainless Steel Water Bottle with Straw Lid, Leak-Proof",
+  "description": "Double-wall insulated stainless steel bottle with a leak-proof straw lid and carry handle.",
+  "gallery": [
+    "https://example.com/G01_main.png",
+    "https://example.com/G02.png",
+    "https://example.com/G03.png",
+    "https://example.com/G04.png",
+    "https://example.com/G05_size.png"
+  ],
+  "sizeChartIndex": 4,
+  "details": [
+    "https://example.com/D01.png",
+    "https://example.com/D02.png"
+  ],
+  "variantProps": ["Color", "Capacity"],
+  "brandId": null,
+  "productAttributes": null,
+  "package": { "weightKg": 0.5, "lengthCm": 25, "widthCm": 10, "heightCm": 10 },
+  "skus": [
+    { "options": { "Color": "Black + White", "Capacity": "750ml" }, "packCount": 2, "sellerSku": "A100-black+white-750ml", "image": "https://example.com/S_black_white.png", "price": 39.99, "stock": 200, "weightKg": 0.9 },
+    { "options": { "Color": "Black", "Capacity": "500ml" }, "packCount": 1, "sellerSku": "A100-black-500ml", "image": "https://example.com/S_black.png", "price": 17.99, "stock": 200, "weightKg": 0.4, "isLead": true },
+    { "options": { "Color": "Black", "Capacity": "750ml" }, "packCount": 1, "sellerSku": "A100-black-750ml", "image": "https://example.com/S_black.png", "price": 21.99, "stock": 200, "weightKg": 0.5 },
+    { "options": { "Color": "White", "Capacity": "500ml" }, "packCount": 1, "sellerSku": "A100-white-500ml", "image": "https://example.com/S_white.png", "price": 19.99, "stock": 200, "weightKg": 0.4 },
+    { "options": { "Color": "White", "Capacity": "750ml" }, "packCount": 1, "sellerSku": "A100-white-750ml", "image": "https://example.com/S_white.png", "price": 21.99, "stock": 200, "weightKg": 0.5 }
+  ]
+}
