@@ -1,0 +1,11 @@
+[
+  {
+    "_说明": "一个任务生成一张图。images 第 1 张是竞品参考图（网址），后面是我们自己商品对应变体的底图（本地路径或网址）。tag 只用英文、数字、下划线，同一个 tag 生成成功后不会重复扣费。",
+    "tag": "A100_01_main_v1",
+    "prompt": "见 references/image-making.md 的提示词模板",
+    "images": ["https://竞品参考图网址.jpg", "../素材/底图/black.jpg", "../素材/底图/gray.jpg"],
+    "size": "3:4",
+    "resolution": "1k",
+    "outDir": "生成图"
+  }
+]
