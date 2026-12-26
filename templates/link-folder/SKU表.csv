@@ -1,0 +1,4 @@
+﻿规格1,规格2,件数,Seller SKU,规格图,售价,库存,重量kg,是否引流
+﻿Black + White,M,2,A100-black+white-M,black_white.png,39.99,200,0.90,否
+﻿Black,M,1,A100-black-M,black.png,17.99,200,0.45,是
+﻿Black,L,1,A100-black-L,black.png,21.99,200,0.45,否

@@ -1,0 +1,10 @@
+{
+  "_说明": "key 是这条链接的唯一货源号，建议：站点-日期-款号-编号。categoryId 可运行 node connectors/miaoshou/lookup.cjs 查看用过的类目。sizeChartFile 是「主图与副图」里尺码表图片的文件名，没有就删掉这一行。",
+  "key": "US-20260101-A100-01",
+  "categoryId": "",
+  "variantProps": ["Color", "Size"],
+  "sizeChartFile": "",
+  "package": { "weightKg": 0.5, "lengthCm": 20, "widthCm": 15, "heightCm": 5 },
+  "brandId": null,
+  "productAttributes": null
+}
